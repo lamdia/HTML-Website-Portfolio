@@ -1,0 +1,36 @@
+body{
+    background-color: white;
+    color: black;
+    width: 100%;
+}
+h1{
+    text-align: center;
+    background-color: pink;
+}
+ul{
+    margin: 0;
+    padding: 0;
+}
+li a{
+    display: block;
+    color: white;
+    background-color: pink;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+img{
+    max-height: 500px; 
+    max-width: 500px;
+}
+
+.ulDivider{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 0px;
+    grid-column: 1 / span 1;
+}
+
+#gridDivider{
+    color: black;
+    background-color: white;
+}
